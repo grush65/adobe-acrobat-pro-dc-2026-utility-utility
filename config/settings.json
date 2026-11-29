@@ -1,0 +1,12 @@
+{
+  "package": "Adobe Acrobat Pro DC 2026 Setup Utility",
+  "version": "v2.3.6",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
